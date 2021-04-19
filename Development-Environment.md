@@ -14,3 +14,5 @@ Password: swtp1
 * Atom (Installed vie POP!_Shop)
 * mope-server (https://github.com/THM-MoTE/mope-server)
 * mope-atom-plugin (https://github.com/THM-MoTE/mope-atom-plugin)
+* jdk `sudo apt install default-jdk` 
+* open modelica (https://openmodelica.org/download/download-linux)
