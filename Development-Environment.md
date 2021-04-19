@@ -11,8 +11,6 @@ encryption: encrypt1
 
 HomeUser: swtp
 
-
-***
 Password: swtp1
 
 ###Additional Software
