@@ -14,7 +14,7 @@ HomeUser: swtp
 Password: swtp1
 
 ###Additional Software
-* Atom (Installed vie POP!_Shop)
+* Atom (Installed via POP!_Shop)
 * mope-server (https://github.com/THM-MoTE/mope-server)
 * mope-atom-plugin (https://github.com/THM-MoTE/mope-atom-plugin)
 * jdk `sudo apt install default-jdk` 
