@@ -6,8 +6,13 @@ This Guide describes the Setup of our DevEnv.
 We are Running POP! OS via Virtualbox.
 
 Installation Guide: https://www.how2shout.com/linux/how-to-install-pop-os-in-virtualbox-virtual-machine/
+
 encryption: encrypt1
+
 HomeUser: swtp
+
+
+***
 Password: swtp1
 
 ###Additional Software
