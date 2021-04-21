@@ -19,3 +19,4 @@ Password: swtp1
 * mope-atom-plugin (https://github.com/THM-MoTE/mope-atom-plugin)
 * jdk `sudo apt install default-jdk` 
 * open modelica (https://openmodelica.org/download/download-linux)
+* modelica libraries `for PKG in `apt-cache search "omlib-.*" | cut -d" " -f1`; do sudo apt-get install -y "$PKG"; done `
