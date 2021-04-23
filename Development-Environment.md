@@ -25,6 +25,8 @@ Password: swtp1
 * jdk (v11.0.10) `sudo apt install default-jdk` 
 > `export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64`
 
+> `sudo su`
+
 > ``echo "JAVA_HOME='/usr/lib/jvm/java-11-openjdk-amd64'" >> /etc/environment`` (Set JavaHome permanetnly) 
 * open modelica (https://openmodelica.org/download/download-linux)
 * modelica libraries ``for PKG in `apt-cache search "omlib-.*" | cut -d" " -f1\`; do sudo apt-get install -y "$PKG"; done ``
