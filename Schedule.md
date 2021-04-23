@@ -8,6 +8,9 @@ Project End 22.08.21
 
 270h / 19 w ≈ 14 h/w
 
+## First Prototype Presentation
+17.05.2021 10:30am
+
 
 
 
