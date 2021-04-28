@@ -32,7 +32,7 @@ Project End 22.08.21
 
 
 ## Final Product Presentation
-??.08.2021 ??:??am
+17.08.2021 ??:??am at KoBIS,
 * Links
 * To
 * Po_Requests 
