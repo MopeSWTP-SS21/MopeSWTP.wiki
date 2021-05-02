@@ -1,5 +1,5 @@
-We have decided to use ZenHub from now on. It gives us an extended KanBan board. On the of the most useful resulting features is the planning poker feature which is already integrated in every issue you create.
+We have reviewed the ZenHub-Addon. It gives one an extended KanBan board. One of the most useful resulting features is the planning poker feature which is already integrated in every issue you create.
 
-Another great tool is the ZenHub Roadmaps feature. We expect a better workflow from it since everyone can have an accurate view of the project's progress. 
+Because of ZenHubs integration we do now have access to the story points and to the epic feature in our GitHub-Project. One thing we have noticed is that we need to make a decision whether we stay in our GitHub-Project or switch to the ZenHub-Version of it. For our first Sprint we stay with the GitHub-Kanban-board since it takes extra effort to setup ZenHub perfectly.
 
-After downloading it from https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud you can simply add it to your browser to finish the installation. It integrates directly into GitHub's user interface with no extra effort.
+Installation: After downloading it from https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud you can simply add it to your browser to finish the installation. It integrates directly into GitHub's user interface.
