@@ -2,6 +2,9 @@
 
 This Guide describes the Setup of our DevEnv.
 You can download the current Version form
+### Version 5:
+https://hbx.fhhrz.net/getlink/fiQ6uo6dJaN7hmFzSRVmyo5T/POP%21_SWTP%20v5.ova
+### Version 4:
 https://hbx.fhhrz.net/getlink/fiFkRUPHw1dQd8ogipjb18HU/POP%21_SWTP%20v4.ova
 
 ### OS: Pop! OS
