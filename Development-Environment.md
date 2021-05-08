@@ -19,9 +19,12 @@ Password: swtp1
 * Git `sudo apt-get install git`
 * mlocate `apt install mlocate`
 * xclip `sudo apt-get install xclip`
-* gradle 
+* gradle
+* gnome tweaks
+* Atom (VSCode via POP!_Shop) 
 * Atom (Installed via POP!_Shop)
 * mope-atom-plugin (https://github.com/THM-MoTE/mope-atom-plugin)
+* language-modelica plugin
 * mope-server Version 0.7.2 
 > Installation via Atom-Pugin caused some Problems
 
@@ -35,6 +38,7 @@ Password: swtp1
 * open modelica (https://openmodelica.org/download/download-linux)
 * modelica libraries ``for PKG in `apt-cache search "omlib-.*" | cut -d" " -f1\`; do sudo apt-get install -y "$PKG"; done ``
 * scala and sbt (https://www.techrepublic.com/article/how-to-install-sbt-on-ubuntu-for-scala-and-java-projects/)
+* Jetbrains Toolbox and IntelliJ 2021.1.1 Community with scala plugin 
 
 ### GIT SSH
 Note : Make sure to follow steps for **Linux**, xclip is already installed
