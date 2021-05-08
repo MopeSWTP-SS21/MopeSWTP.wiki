@@ -19,3 +19,7 @@ view open ports
 - a: Tells netstat to show all sockets
 - t: Tells netstat to list TCP ports
 - u: Tells netstat to list UDP ports
+
+view processes on port `lsof -i:####`
+
+kill processes on port `kill $(lsof -t -i:"####")`
