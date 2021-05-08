@@ -13,3 +13,9 @@ git clone https://github.com/THM-MoTE/EnhancedWatchService.git
 git clone https://github.com/THM-MoTE/recently.git
 git clone https://github.com/THM-MoTE/mope-server.git
 ```
+view open ports
+`netstat -atu`
+
+- a: Tells netstat to show all sockets
+- t: Tells netstat to list TCP ports
+- u: Tells netstat to list UDP ports
