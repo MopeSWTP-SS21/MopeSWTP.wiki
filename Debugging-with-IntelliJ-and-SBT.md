@@ -1,0 +1,11 @@
+- select the build.sbt File located in the mope-server directory.
+- wait until everything is loaded and the JDK is indexed... not sure what this does
+- set breakpoints
+- for example  mope-server/src/main/scala/de/thm/mope/MoPE.scala line 35
+- and/or  mope-server/src/main/scala/de/thm/mope/compiler/OMCompiler.scala line 73 and 75
+- select MoPE configuration and hit the deBUG button
+- if this configuration does not exist, rightclick on mope-server/src/main/scala/de/thm/mope/MoPE.scala and select debug
+- after a little wait u should stop in line 35 :)
+- hit resume and connect atom
+- check model with atom -> you sould hit breakpoint in line 73/75
+
