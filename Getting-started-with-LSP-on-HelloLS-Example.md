@@ -9,8 +9,8 @@
 **Wie implementiert man LSP für das eigene Projekt? **
 
 2 Möglichkeiten:
-	- Mit LSP4J: ist eine Java-Implementierung von LSP
-	- Selbst, mithilfe von der Spezifikation von LSP https://microsoft.github.io/language-server-protocol/specification
+> Mit LSP4J: ist eine Java-Implementierung von LSP
+> Selbst, mithilfe von der Spezifikation von LSP https://microsoft.github.io/language-server-protocol/specification
 
 LSP4J hat Schnittstellen für LSP, die für unsere Sprache Modelica implementiert werden müssen. Es gibt hier 3 Klassen:
 	- Language Server - zum Initialisieren vom Language-Server
