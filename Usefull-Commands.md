@@ -29,5 +29,6 @@ useful git commands
 git status -> shows working branch, commits and unpushed stuff
 git branch -a -> lists all branches and shows the branch you are currently working on
 git checkout <branchName> -> switches to the branch you choose and want to work on
+ssh -T git@github.com -> check ssh authentication
 ```
 
