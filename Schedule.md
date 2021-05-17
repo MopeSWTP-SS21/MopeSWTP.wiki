@@ -12,11 +12,9 @@ Project End 22.08.21
 17.05.2021 10:30am
 * https://github.com/MopeSWTP-SS21/MopeSWTP/issues/14
 
-## Second Prototype Presentation
-??.06.2021 ??:??am
-* Links
-* To
-* Po_Requests 
+## First Prototype Presentation (This Time for Real:) )
+31.05.2021 10:30am
+* Updated: https://github.com/MopeSWTP-SS21/MopeSWTP/issues/14 
 
 ## Third Prototype Presentation
 ??.6/7.2021 ??:??am
