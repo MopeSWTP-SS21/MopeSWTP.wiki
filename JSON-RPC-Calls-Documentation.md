@@ -1,8 +1,7 @@
-## checkModel Request
+## checkModel Request - `@JsonRequest checkModel(String modelName)`
 
-Client sends a request to the server in order to check ...
+Client sends a request to the server in order to check a model provided by the parameter `modelName`. The server responds to the `checkModel` request with a String, which the client receives with the method `get()`
 
-`@JsonRequest checkModel(String modelName)`
 
 ##  loadModel Request 
 
