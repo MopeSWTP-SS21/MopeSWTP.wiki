@@ -11,6 +11,7 @@ end checkModel;
 The parameter `String modelName` has to be a qualified Modelica model name, which can be found in the Modelica Path.
 The server responds to the `checkModel` request with an instance of `MopeModelicaService` which in return provides a String as an output with a number of variables and equations within the checked model.
 
+
 ###  JsonRequest `loadModel(String modelName)`
 Client sends a request to the server in order to load a model provided by the parameter `modelName`. The parameter has to fullfil the same criteria as the parameter of `checkModel` does. The OMC Scripting command `loadModel`shares the same name as the RPC Call and is defined as follows:
 
@@ -25,8 +26,10 @@ end loadModel;
 </code></pre>
 The server also responds to the `loadModel` request with a `MopeModelicaService` instance which provides the string output whether the load-process was successful or not. 
 
+
 ### JsonRequest `loadFile(String path)`
-Client sends a request to the server in order to load a file provided by the parameter `path`. The server responds to the `loadFile` request with a String, which the client receives with the method `get()`. In case the Call has not been executed the method returns `null`.
+Client sends a request to the server in order to load a file provided by the parameter `path`. The parameter The server responds to the `loadFile` request with a String
+
 
 ### JsonRequest `initializeModel(String modelName)`
 more coming soon
