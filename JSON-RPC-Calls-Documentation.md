@@ -46,7 +46,14 @@ The server responds to the `getModelicaPath` request with an instance of `MopeMo
 
 
 ### JsonRequest `addModelicaPath(String path)`
-Client sends a request to the server to add a ... The server responds to the `addModelicaPath` request with a String, which the client receives with the method `get()`. In case the method has not been used `null` is returned.
+Client sends a request to the server to add a path (e.g. of a model) to the modelica library. Them OMC Scripting command used here is `setModelicaPath` and is defined like this: 
+
+<pre><code>function setModelicaPath
+  input String modelicaPath;
+  output Boolean success;
+end setModelicaPath;;</pre></code>
+
+The server responds to the `addModelicaPath` request with an instance of `MopeModelicaService` which returns a String as an output, which lists all the Modelica Library Paths. 
 
 
 ### JsonRequest `getCompilerVersion()`
