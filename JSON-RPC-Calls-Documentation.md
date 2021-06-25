@@ -9,10 +9,21 @@ end checkModel;
 </code></pre>
   
 The parameter `String modelName` has to be a qualified Modelica model name, which can be found in the Modelica Path.
-The server responds to the `checkModel` request with an instance of `ModelicaService` which in return provides a String as an output with a number of variables and equations within the checked model.
+The server responds to the `checkModel` request with an instance of `MopeModelicaService` which in return provides a String as an output with a number of variables and equations within the checked model.
 
 ###  JsonRequest `loadModel(String modelName)`
-Client sends a request to the server in order to load a model provided by the parameter `modelName`. The server responds to the `loadModel` request with a String, which the client receives with the method `get()`. In case the Call has not been executed the method returns `null`.
+Client sends a request to the server in order to load a model provided by the parameter `modelName`. The parameter has to fullfil the same criteria as the parameter of `checkModel` does. The OMC Scripting command `loadModel`shares the same name as the RPC Call and is defined as follows:
+
+<pre><code>function loadModel
+  input TypeName className;
+  input String[:] priorityVersion = {"default"};
+  input Boolean notify = false "Give a notification of the libraries and versions that were loaded";
+  input String languageStandard = "" "Override the set language standard. Parse with the given setting, but do not change it permanently.";
+  input Boolean requireExactVersion = false "If the version is required to be exact, if there is a uses Modelica(version=\"3.2\"), Modelica 3.2.1 will not match it.";
+  output Boolean success;
+end loadModel;
+</code></pre>
+The server also responds to the `loadModel` request with a `MopeModelicaService` instance which provides the string output whether the load-process was successful or not. 
 
 ### JsonRequest `loadFile(String path)`
 Client sends a request to the server in order to load a file provided by the parameter `path`. The server responds to the `loadFile` request with a String, which the client receives with the method `get()`. In case the Call has not been executed the method returns `null`.
