@@ -34,11 +34,20 @@ Client sends a request to the server in order to load a file provided by the par
 ### JsonRequest `initializeModel(String modelName)`
 more coming soon
 
+
 ### JsonRequest `getModelicaPath()`
-Client sends a request to the server to get the modelica path. The server responds to the `getModelicaPath` request with a String, which the client receives with the method `get()`. In case the method has not been used `null` is returned.
+Client sends a request to the server to get the modelica library path. Here the used OMC Scripting Commands looks like this: 
+
+<pre><code>function getModelicaPath
+  output String modelicaPath;
+end getModelicaPath;</pre></code>
+
+The server responds to the `getModelicaPath` request with an instance of `MopeModelicaService` and it returns a String with the Modelica Library Paths on the system.
+
 
 ### JsonRequest `addModelicaPath(String path)`
 Client sends a request to the server to add a ... The server responds to the `addModelicaPath` request with a String, which the client receives with the method `get()`. In case the method has not been used `null` is returned.
+
 
 ### JsonRequest `getCompilerVersion()`
 Client sends a request to the server to receive the actual compiler version. The OMC Scripting Command used here is `getVersion`, which has a following definition: 
