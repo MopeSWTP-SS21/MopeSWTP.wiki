@@ -1,7 +1,15 @@
 ### JsonRequest `checkModel(String modelName)`
 
-Client sends a request to the server in order to check a model provided by the parameter `modelName`. The server responds to the `checkModel` request with a String, which the client receives with the method `get()`. In case the Call has not been executed the method returns `null`.
-
+Client sends a request to the server in order to check a model provided by the parameter `modelName`. The OMC scripting command which is used here is defined as follows:
+    
+<pre><code>function checkModel
+    input TypeName className;
+    output String result;
+end checkModel;
+</code></pre>
+  
+The parameter `String modelName` has to be a qualified Modelica model name, which can be found in the Modelica Path.
+The server responds to the `checkModel` request with an instance of `ModelicaService` which in return provides a String as an output with a number of variables and equations within the checked model.
 
 ###  JsonRequest `loadModel(String modelName)`
 Client sends a request to the server in order to load a model provided by the parameter `modelName`. The server responds to the `loadModel` request with a String, which the client receives with the method `get()`. In case the Call has not been executed the method returns `null`.
