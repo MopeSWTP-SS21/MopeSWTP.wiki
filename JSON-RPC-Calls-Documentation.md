@@ -41,4 +41,13 @@ Client sends a request to the server to get the modelica path. The server respon
 Client sends a request to the server to add a ... The server responds to the `addModelicaPath` request with a String, which the client receives with the method `get()`. In case the method has not been used `null` is returned.
 
 ### JsonRequest `getCompilerVersion()`
-Client sends a request to the server to receive the actual compiler version. The server responds to the `getCompilerVersion` request with a String, which the client receives with the method `get()`. In case the method has not been used `null` is returned.
+Client sends a request to the server to receive the actual compiler version. The OMC Scripting Command used here is `getVersion`, which has a following definition: 
+
+<pre><code>
+function getVersion
+  input TypeName cl = $Code(OpenModelica);
+  output String version;
+end getVersion;
+</pre></code>
+
+The server responds to the `getCompilerVersion` request with an instance of `MopeModelicaService` which returns a string output with the current version of the Modelica compiler. 
