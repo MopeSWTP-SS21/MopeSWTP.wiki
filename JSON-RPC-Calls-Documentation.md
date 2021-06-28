@@ -28,11 +28,22 @@ The server also responds to the `loadModel` request with a `MopeModelicaService`
 
 
 ### JsonRequest `loadFile(String path)`
-Client sends a request to the server in order to load a file provided by the parameter `path`. The parameter The server responds to the `loadFile` request with a String
+Client sends a request to the server in order to load a file provided by the parameter `path`. The parameter has to be an absolute path of the model you want to add the Modelica library. The server responds to the `loadFile` request with a String whether it was successful or not. The OMC Scrpiting command used here is `loadFile` and it is defined like this: 
+
+<pre><code>
+function loadFile
+  input String fileName;
+  input String encoding = "UTF-8";
+  input Boolean uses = true;
+  input Boolean notify = true "Give a notification of the libraries and versions that were loaded";
+  input Boolean requireExactVersion = false "If the version is required to be exact, if there is a uses Modelica(version=\"3.2\"), Modelica 3.2.1 will not match it.";
+  output Boolean success;
+end loadFile;
+</code></pre>
 
 
 ### JsonRequest `initializeModel(String modelName)`
-more coming soon
+is not implemented yet - more coming soon
 
 
 ### JsonRequest `getModelicaPath()`
