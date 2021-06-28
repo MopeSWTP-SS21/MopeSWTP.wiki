@@ -54,3 +54,18 @@ Result [result="/usr/bin/../lib/omlibrary:/home/examplefolder/.openmodelica/libr
 </code></pre>
 
 Note that that the paths are separated by the colon `:`.
+
+</br>
+<br/>
+
+`check Model` command checks the model and returns a number of variables and equations in it. You usually use that command after `loadFile` or `loadModel` command. 
+
+</br>
+<br/>
+
+`initialize Model` is not implemented yet. 
+
+</br>
+<br/>
+
+`exit` command shutdowns the application. By default all sockets will be closed and the client and the server stop. 
