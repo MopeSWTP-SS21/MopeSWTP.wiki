@@ -15,7 +15,7 @@ After we have started our application, we see all the options in the output the 
 
 The command prompt `>` asks for a digit which will trigger the corresponding action. Let's look on each one in detail: 
 
-`Initilize server` is the first option in the given output and it will "initiliaze" the server. In fact initializing the server means that the client sends an initialize request [(see LSP Specification)](https://microsoft.github.io/language-server-protocol/specifications/specification-current/) in order to tell the server start (add the ZMQ-Client). This is the first request from the client to the server and server has to answer. After the server response to the client, the client is able to send further requests. Any other option selected by the user without initializing the server first will lead to an error. If the initialization was successful you should see the following output: 
+`Initilize server` is the first option in the given output and it will "initiliaze" the server. In fact initializing the server means that the client sends an initialize request [(see LSP Specification)](https://microsoft.github.io/language-server-protocol/specifications/specification-current/) in order to tell the server start (add the ZMQ-Client). This is the first request from the client to the server and the server has to answer. After the server responses to the client, the client is able to send further requests. Any other option selected by the user without initializing the server first will lead to an error. If the initialization was successful you should see the following output: 
 
 <pre><code>
 INFO [pool-1-thread-1] (MopeLSPClient.java:30) - Client->showMessage
@@ -33,8 +33,24 @@ INFO [pool-1-thread-1] (MopeLSPClient.java:30) - Client->showMessage
 </br>
 <br/>
 
-`load File` loads a Modelica file (*.mo) and adds it to the Modelica library. Therefore it has to be an absolute path. If the file was loaded successfully you will that message: 
+`load File` loads a Modelica file (*.mo) and adds it to the Modelica library. Therefore it has to be an absolute path. If the file was loaded successfully you should see that output: 
 
 <pre><code>
 Result [result=true, error=Optional.empty]
 </code></pre>
+
+</br>
+<br/>
+
+`load Model` command is to load a model. The difference to the previous `load File`command is that it should be used after you successfully add the path (via `Add a folder to ModelicaPath`) to the Modelica library. So it just loads a Model from the library.
+
+</br>
+<br/>
+
+`Add a folder to ModelicaPath` command does add a path of the folder (you want to add) to the Modelica library. Which leads us directly to the `Show ModelicaPath` command. As it already says in the name you can print the paths of the Modelica library. The initial output (after the server has been started) looks like this e.g.: 
+
+<pre><code>
+Result [result="/usr/bin/../lib/omlibrary:/home/examplefolder/.openmodelica/libraries/", error=Optional.empty]
+</code></pre>
+
+Note that that the paths are separated by the colon `:`.
