@@ -1,3 +1,6 @@
+# Some often used OMShell commands
+`setModelicaPath(getModelicaPath() + ":/home/swtp/modelica/LotkaVolterra")` To add LotkaVolterra Folder to path
+
 # Clone all necessary Repos 
 ###  ssh
 ```
