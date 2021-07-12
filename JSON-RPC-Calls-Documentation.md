@@ -78,3 +78,6 @@ end getVersion;
 </pre></code>
 
 The server responds to the `modelica/getCompilerVersion` request with an instance of `MopeModelicaService` which returns a string output with the current version of the Modelica compiler. 
+
+### JsonRequest `textdocument/completion(CompletionParams position)`
+The Completion request is sent from the client to the server to compute completion items at a given cursor position. Server responses to the Completion request with an instance of `TextDocumentService` which provides an Object. With `toString()` method we receive a string representing this object. 
