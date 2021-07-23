@@ -9,7 +9,9 @@ After we have started our application, we see all the options in the output the 
 6: Initialize Model
 7: Add Folder to ModelicaPath
 8: Show ModelicaPath
-9 : Exit
+9 : Complete
+98: Exit - Disconnect
+99: Exit -Shutdown Server
 > 
 </code></pre>
 
@@ -68,4 +70,4 @@ Note that that the paths are separated by the colon `:`.
 </br>
 <br/>
 
-`exit` command shutdowns the application. By default all sockets will be closed and the client and the server stop. 
+The `Exit` commands disconnect the client. Additionally command `99` shutdowns the server. All sockets will be closed and the client and the server stop. 
