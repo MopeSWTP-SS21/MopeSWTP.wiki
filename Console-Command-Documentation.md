@@ -70,4 +70,9 @@ Note that that the paths are separated by the colon `:`.
 </br>
 <br/>
 
+`Complete` will trigger the completion feature. By selecting this option a completion request will be sent from the clent to server to compute completion items at a given cursor position. The cursor position is identified by the line and the column.
+
+</br>
+<br/>
+
 The `Exit` commands disconnect the client. Additionally command `99` shutdowns the server. All sockets will be closed and the client and the server stop. 
