@@ -75,6 +75,13 @@ Note that that the paths are separated by the colon `:`.
 `Complete` will trigger the completion feature. By selecting this option a completion request will be sent from the clent to server to compute completion items at a given cursor position. The cursor position is identified by the line and the column.
 
 </br>
+
+<br/>
+
+`Get Documentation` will return html-code for a given Classname. The client sends a request to the server and the server responds with the according documentation formatted in html using Compiler Adapter.
+
+</br>
+
 <br/>
 
 The `Exit` commands disconnect the client. Additionally command `99` shutdowns the server. If the user selects this option, actually a lot happens behind the scene. Command `99` triggers a shutdown request which is sent from the client to the server. It asks the server to shut down. What server does here is it stops the omc process first. Then it notifies all connected clients by sending them a notification. It does not exit yet! The client, who triggered this command, sends an exit notification to the server after receiving the previous notification from the server. Server exits now and closes hia socket. Consequently the client and the server stop. 
